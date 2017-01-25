@@ -1,7 +1,6 @@
 #Format of the commit message
 
-`<type>(<scope>): <subject>`
-`<BLANK LINE>`
+`<type>(<scope>): <subject>``<BLANK LINE>`
 `<body>`
 `<BLANK LINE>`
 `<footer>`
